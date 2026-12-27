@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivaraj45678.github.io/stylematch-ai-website/sitemap.xml

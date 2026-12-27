@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About StyleMatch AI — Mission, Architecture &amp; Roadmap</title>
+  <meta name="description" content="Learn about StyleMatch AI, an independent India-focused Android fashion-tech project combining transparent outfit scoring, INR budgeting, and on-device privacy.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shivaraj45678.github.io/stylematch-ai-website/about.html">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About StyleMatch AI">
+  <meta property="og:description" content="Mission, India-first styling design, honest pre-release status, and development roadmap for StyleMatch AI.">
+  <meta property="og:url" content="https://shivaraj45678.github.io/stylematch-ai-website/about.html">
+  <meta property="og:image" content="https://shivaraj45678.github.io/stylematch-ai-website/assets/brand/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-link" href="index.html" aria-label="StyleMatch AI Home">
+        <img class="brand-mark" src="assets/brand/favicon.svg" alt="" width="38" height="38">
+        <span class="brand-wordmark">StyleMatch <span>AI</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="affiliate-disclosure.html">Disclosure</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="status-dot"></span> Independent Pre-Release Project</span>
+        <h1>Styling clarity for the <span class="gradient-text">Indian wardrobe.</span></h1>
+        <p>StyleMatch AI is being built to answer a practical everyday question: <em>"What complete outfit looks cohesive for this occasion, suits Indian weather, and actually fits my total INR budget?"</em></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid-2">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Why Built Specifically for India</h3>
+            <p>Most fashion apps ignore Indian context — humid summers, monsoon fabrics, festive and wedding/sangeet ensembles, regional sizing, and INR budget planning across multiple shopping platforms. StyleMatch AI puts those constraints at the center of its recommendation engine.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Privacy &amp; Explainability First</h3>
+            <p>There are no black-box recommendations or secret photo uploads. Every match score shows exact point breakdowns, and optional selfie/outfit photos picked via the Android Photo Picker are analyzed 100% locally on the device for dominant colors and warmth index.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Current Project Status -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Current Project Status</span>
+          <h2>An honest snapshot of where StyleMatch AI stands today.</h2>
+          <p>We publish exact engineering status rather than inflated launch claims.</p>
+        </div>
+
+        <div class="info-table-wrap reveal">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>Area</th>
+                <th>Actual Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Android Application</strong></td>
+                <td>In active development (pre-release)</td>
+                <td>Not yet published on Google Play or any third-party app store. Built with Kotlin 2.1, Jetpack Compose, Material 3, Hilt, Room, and Ktor Client.</td>
+              </tr>
+              <tr>
+                <td><strong>Product Catalog</strong></td>
+                <td>Offline sample JSON (56 items)</td>
+                <td>Bundled items display color swatches and indicative INR reference prices only. No live retailer product feeds are connected yet.</td>
+              </tr>
+              <tr>
+                <td><strong>Retailer Links</strong></td>
+                <td>Safe HTTPS search links</td>
+                <td>Links open official retailer search pages in Android Custom Tabs so users verify live price, size, and stock directly on the retailer.</td>
+              </tr>
+              <tr>
+                <td><strong>Affiliate Approvals</strong></td>
+                <td>None claimed / Pending applications</td>
+                <td>StyleMatch AI has no active affiliate approval or partnership with Flipkart, Amazon India, Myntra, Ajio, or any retailer at this time.</td>
+              </tr>
+              <tr>
+                <td><strong>3D Avatar Studio</strong></td>
+                <td>Working stylized GLB prototype</td>
+                <td>Uses rigged glTF 2.0 avatars with Idle, Walk, 360° Turn, and Runway animations. Photorealistic cloth simulation is not part of the current build.</td>
+              </tr>
+              <tr>
+                <td><strong>Backend Service</strong></td>
+                <td>Optional FastAPI blueprint included</td>
+                <td>Core Python business logic exists in the repo; cloud production hosting is not yet deployed.</td>
+              </tr>
+              <tr>
+                <td><strong>Legal Entity / Identity</strong></td>
+                <td><span class="owner-flag">Owner Confirmation Pending</span></td>
+                <td>Developed independently via GitHub account <code>Shivaraj45678</code>. Registered entity name, mailing address, and public support email are pending owner confirmation.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Development Roadmap</span>
+          <h2>Phased build, zero shortcuts.</h2>
+        </div>
+
+        <div class="roadmap">
+          <div class="roadmap-card reveal">
+            <span class="roadmap-status status-done">● Phase 1 — Built</span>
+            <h3>Core Android Prototype</h3>
+            <ul>
+              <li>Transparent rule &amp; color-harmony recommendation engine</li>
+              <li>Combined INR outfit budget calculator</li>
+              <li>On-device photo dominant color analyzer</li>
+              <li>Local Room wardrobe, wishlist &amp; feedback learning</li>
+              <li>Stylized rigged GLB 3D avatar preview studio</li>
+            </ul>
+          </div>
+          <div class="roadmap-card reveal">
+            <span class="roadmap-status status-next">● Phase 2 — Planned</span>
+            <h3>Approved Feeds &amp; Compliance</h3>
+            <ul>
+              <li>Apply for legitimate affiliate programs / product feeds</li>
+              <li>Replace indicative sample items with approved live/feed data</li>
+              <li>Add clear price-timestamp &amp; affiliate disclosures in-app</li>
+              <li>Complete Play Store readiness &amp; privacy compliance</li>
+            </ul>
+          </div>
+          <div class="roadmap-card reveal">
+            <span class="roadmap-status status-future">● Phase 3 — Long Term</span>
+            <h3>Enhanced Vision &amp; Styling</h3>
+            <ul>
+              <li>Optional opt-in visual similarity search backend</li>
+              <li>Improved garment asset library for 3D previews</li>
+              <li>Expanded Indian ethnic, footwear &amp; accessory taxonomy</li>
+              <li>Physical device performance benchmarking &amp; release</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Foundation -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Architecture Snapshot</span>
+          <h2>Clean, auditable engineering.</h2>
+          <p>The Android prototype follows Clean Architecture with MVVM and strict HTTPS validation.</p>
+        </div>
+        <div class="card-grid-3">
+          <div class="card reveal">
+            <h3>Native Android Stack</h3>
+            <p>Kotlin 2.1, Jetpack Compose, Material 3, Hilt dependency injection, Kotlin Coroutines &amp; StateFlow, Room persistence, DataStore preferences, and WorkManager.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Security-First Design</h3>
+            <p>Optional integration secrets are encrypted locally via Android Keystore (AES-256-GCM). No API keys or credentials are committed to public source code.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Safe Outbound Links</h3>
+            <p>All shopping URLs pass strict HTTPS validation and open via Android Custom Tabs with zero unauthorized scraping or hidden redirects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="index.html">
+            <img class="brand-mark" src="assets/brand/favicon.svg" alt="" width="34" height="34">
+            <span class="brand-wordmark">StyleMatch <span>AI</span></span>
+          </a>
+          <p>An independent, pre-release Android personal fashion styling and outfit budgeting project designed for India. Not yet published on Google Play; no retailer partnerships or affiliate approvals are claimed.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About StyleMatch AI</a></li>
+            <li><a href="features.html">Features &amp; Screens</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Transparency &amp; Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://github.com/Shivaraj45678/stylematch-ai" target="_blank" rel="noopener noreferrer">Android Repository</a></li>
+            <li><a href="https://github.com/Shivaraj45678/stylematch-ai-website" target="_blank" rel="noopener noreferrer">Website Repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> StyleMatch AI (Pre-Release Project by Shivaraj45678). All trademarks belong to their respective owners.</span>
+        <span>Prices &amp; availability always depend on third-party retailers.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
