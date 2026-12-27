@@ -1350,6 +1350,12 @@ h1, h2, h3, h4 {
 @media (max-width: 780px) {
   .menu-toggle {
     display: inline-flex;
+    margin-left: auto;
+  }
+  .site-header nav {
+    position: absolute;
+    width: 0;
+    height: 0;
   }
   .nav-links {
     position: fixed;
